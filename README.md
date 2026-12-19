@@ -10,7 +10,7 @@ research_interests = {
 }
 ```
 
-## About Me
+## About Me ##
 
 Independent cybersecurity researcher and aspiring security engineer
 with a particular interest in understanding how operating systems,
@@ -25,7 +25,7 @@ I have completed 60 credits toward a B.S. in Cybersecurity at
 Southern New Hampshire University, 
 alongside professional training and certifications from IBM, Google, ISC2, EC-Council, and CISA.
 
-## [Research Interests]
+## Research Interests
 
 - Digital Forensics and Incident Response (DFIR)
 - Threat Detection Engineering
@@ -47,7 +47,7 @@ alongside professional training and certifications from IBM, Google, ISC2, EC-Co
 
 ## Technical Environment
 
-## [Operating Systems]
+## Operating Systems
 
 macOS, Linux, Windows
 
@@ -88,7 +88,7 @@ requires an understanding of adversarial
 thinking, and the discipline to challenge
 one's own assumptions.
 
-## [AI-Assisted Development]
+## AI-Assisted Development
 
 I incorporate AI-assisted programming and 
 research into my development
