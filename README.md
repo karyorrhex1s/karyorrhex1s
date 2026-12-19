@@ -1,5 +1,1 @@
-macOS {
-    DFIR;
-    Threat Detection Engineering;
-    Offensive Security(Research,Engineering)
-}
+Cybersecurity researcher focused on DFIR, detection engineering, macOS security and adversary emulation. Python, Go and Bash. Building PurpleOps.
