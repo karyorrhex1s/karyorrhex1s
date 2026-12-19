@@ -36,7 +36,7 @@ alongside professional training and certifications from IBM, Google, ISC2, EC-Co
 - Cloud Security Engineering
 - AI-Augmented Security Research
 
-## Featured Projects
+## [Featured Projects]
 
 | Project | Focus | Status |
 
@@ -45,8 +45,7 @@ alongside professional training and certifications from IBM, Google, ISC2, EC-Co
 | [PurpleOps](https://github.com/karyorrhex1s/PurpleOps) | Detection engineering and adversary emulation research | Research framework |
 
 ## Technical Environment
-
-## {Operating Systems}
+## [Operating Systems]
 
 macOS, Linux, Windows
 
@@ -62,7 +61,7 @@ Wireshark, tcpdump, Nmap, osquery, Snort, MITRE ATT&CK
 
 JetBrains, GoLand, Xcode, VS Code, Git
 
-## {Current Development Objectives}
+## [Current Development Objectives]
 
 - Refactoring and validating existing security research prototypes.
 - Developing reproducible detection engineering experiments.
@@ -87,7 +86,7 @@ requires an understanding of adversarial
 thinking, and the discipline to challenge
 one's own assumptions.
 
-## {AI-Assisted Development}
+## [AI-Assisted Development]
 
 I incorporate AI-assisted programming and 
 research into my development
@@ -119,9 +118,8 @@ learn from experienced practitioners.
 
 [LinkedIn](https://www.linkedin.com/in/mbourgeoisx86)
 
-"""
+
 
 "In God we trust. All others must bring data." 
    — W. Edwards Deming
-
-"""
+   
