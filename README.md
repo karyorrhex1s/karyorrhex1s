@@ -25,7 +25,7 @@ I have completed 60 credits toward a B.S. in Cybersecurity at
 Southern New Hampshire University, 
 alongside professional training and certifications from IBM, Google, ISC2, EC-Council, and CISA.
 
-## Research Interests
+## [Research Interests]
 
 - Digital Forensics and Incident Response (DFIR)
 - Threat Detection Engineering
@@ -36,7 +36,7 @@ alongside professional training and certifications from IBM, Google, ISC2, EC-Co
 - Cloud Security Engineering
 - AI-Augmented Security Research
 
-## [Featured Projects]
+## Featured Projects
 
 | Project | Focus | Status |
 
@@ -44,7 +44,9 @@ alongside professional training and certifications from IBM, Google, ISC2, EC-Co
 | [CaelusXPC](https://github.com/karyorrhex1s/caelusXPC) | File integrity monitoring and system security | Experimental prototype |
 | [PurpleOps](https://github.com/karyorrhex1s/PurpleOps) | Detection engineering and adversary emulation research | Research framework |
 
+
 ## Technical Environment
+
 ## [Operating Systems]
 
 macOS, Linux, Windows
@@ -61,7 +63,7 @@ Wireshark, tcpdump, Nmap, osquery, Snort, MITRE ATT&CK
 
 JetBrains, GoLand, Xcode, VS Code, Git
 
-## [Current Development Objectives]
+## Current Development Objectives
 
 - Refactoring and validating existing security research prototypes.
 - Developing reproducible detection engineering experiments.
