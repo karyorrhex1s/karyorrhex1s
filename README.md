@@ -21,7 +21,7 @@ My research interests center around identifying observable evidence
 of malicious activity, developing detection hypotheses, and exploring
 how adversary techniques can inform defensive engineering.
 
-I have completed 60 credits toward a B.S. in Cybersecurity at 
+Pursuing B.Sc. in Cybersecurity at 
 Southern New Hampshire University, 
 alongside professional training and certifications from IBM, Google, ISC2, EC-Council, and CISA.
 
@@ -40,9 +40,15 @@ alongside professional training and certifications from IBM, Google, ISC2, EC-Co
 
 | Project | Focus | Status |
 
-| [SecureNetMonitor](https://github.com/karyorrhex1s/macOS) | Network traffic analysis and anomaly detection | Experimental prototype |
-| [CaelusXPC](https://github.com/karyorrhex1s/caelusXPC) | File integrity monitoring and system security | Experimental prototype |
-| [PurpleOps](https://github.com/karyorrhex1s/PurpleOps) | Detection engineering and adversary emulation research | Research framework |
+| [SecureNetMonitor](https://github.com/karyorrhex1s/macOS) |
+*Network traffic analysis and anomaly
+detection*
+| Experimental prototype |
+
+| [CaelusXPC](https://github.com/karyorrhex1s/caelusXPC) | *File integrity monitoring and system security*
+| Experimental prototype |
+
+| [PurpleOps](https://github.com/karyorrhex1s/PurpleOps) | *Detection engineering and adversary emulation research* | Research framework |
 
 
 ## Technical Environment
@@ -121,7 +127,7 @@ learn from experienced practitioners.
 [LinkedIn](https://www.linkedin.com/in/mbourgeoisx86)
 
 
-
-"In God we trust. All others must bring data." 
-   — W. Edwards Deming
-   
+```
+"In God we trust. All others must bring data."
+           —W. Edwards Deming
+```
